@@ -11,8 +11,17 @@
 └── README.md    — このファイル
 ```
 
-外部依存は Google Fonts のみ（Fraunces / Manrope / JetBrains Mono / Noto Serif JP / Noto Sans JP）。
+外部依存は Google Fonts（Fraunces / Manrope / JetBrains Mono / Noto Serif JP / Noto Sans JP）と Google Analytics。
 ビルドプロセス・サーバーサイド処理は一切なし。
+
+## アクセス解析
+
+Google Analytics 4 の測定 ID `G-J30DC963XQ` を `index.html` の `<head>` 内に直接設定している。
+測定 ID は公開用の識別子であり、秘密情報ではない。
+
+GitHub Pages への反映後、サイトを開き、Google Analytics の「レポート → リアルタイム」でアクセスの受信を確認する。
+広告ブロッカーやブラウザの追跡防止設定によって計測されない場合がある。
+計測対象はコード公開後のアクセスで、導入前の訪問履歴は復元されない。
 
 ## ページ構成
 
